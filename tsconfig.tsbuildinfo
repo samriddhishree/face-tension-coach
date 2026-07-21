@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/alertbanner.tsx","./src/components/camerapreview.tsx","./src/components/controls.tsx","./src/components/statuspanel.tsx","./src/lib/expressionanalyzer.ts","./src/lib/facelandmarker.ts","./src/lib/notifications.ts","./src/lib/sound.ts","./src/types/expression.ts"],"version":"5.9.3"}
